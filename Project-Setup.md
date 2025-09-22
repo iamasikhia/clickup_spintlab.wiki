@@ -4,7 +4,7 @@ To setup the project in your local IDE:
 1. Clone the repository
 2. Run `npm i` to install the project's dependencies
 3. Follow the instructions to [setup Biome](https://github.com/iamasikhia/clickup_spintlab/wiki/Biome-Setup) in your IDE
-4. Follow the instructions to link with the Vercel project and setup environment variables [here](url)
+4. Follow the instructions to link with the Vercel project and setup environment variables [here](https://github.com/iamasikhia/clickup_spintlab/wiki/Environment-Variable-Setup)
 
 ## To Run the Dev Server
 
