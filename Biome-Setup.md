@@ -14,6 +14,19 @@ To make Biome your default formatter open a supported file (such as a `.ts` or `
 3. Select *Configure Default Formatter*
 4. Select *Biome*
 
+To have Biome automatically format and fix on save in VS Code:
+1. Set `editor.formatOnSave` setting to `true`
+2. Update VS Code’s `editor.codeActionsOnSave` setting to include the following:
+```
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit"
+  }
+}
+```
+
+See more details [here](https://biomejs.dev/reference/vscode/#formatting).
+
 ### For other IDEs:
 Please see this page [here](https://biomejs.dev/guides/editors/first-party-extensions/) in the Biome documentation and follow the steps for your respective IDE.
 
