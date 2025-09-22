@@ -1,1 +1,1 @@
-Welcome to the clickup_spintlab wiki!
+Please start [here](https://github.com/iamasikhia/clickup_spintlab/wiki/Project-Setup) for details on how to setup the project in your IDE
