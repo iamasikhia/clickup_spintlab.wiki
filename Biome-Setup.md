@@ -27,7 +27,7 @@ To have Biome automatically format and fix on save in VS Code:
 
 See more details [here](https://biomejs.dev/reference/vscode/#formatting).
 
-If you do not wish to enable automatic formatting/fixing please see usage instructions [[here](https://biomejs.dev/guides/getting-started/#usage)](url).
+If you do not wish to enable automatic formatting/fixing please see usage instructions [here](https://biomejs.dev/guides/getting-started/#usage).
 
 ### For other IDEs:
 Please see this page [here](https://biomejs.dev/guides/editors/first-party-extensions/) in the Biome documentation and follow the steps for your respective IDE.
