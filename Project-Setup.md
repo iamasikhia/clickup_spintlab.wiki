@@ -19,6 +19,6 @@ To setup the project in your local IDE:
 
 ## Branching
 
-While working on tasks/features, please create a branch off the `dev` branch and work there.
+While working on tasks/features, please create a branch off the `dev` branch and commit your work there.
 1. Switch to the `dev` branch: `git checkout dev`
 2. Create your feature branch: `git checkout -b feature-branch-name`
