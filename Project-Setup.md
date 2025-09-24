@@ -16,3 +16,9 @@ To setup the project in your local IDE:
 1. Build the application: `npm run build`
 2. Start the development server: `npm run start`
 3. Navigate to http://localhost:3000/ (or whatever port is specified in the command line)
+
+## Branching
+
+While working on tasks/features, please create a branch off the `dev` branch and work there.
+1. Switch to the `dev` branch: `git checkout dev`
+2. Create your feature branch: `git checkout -b feature-branch-name`
